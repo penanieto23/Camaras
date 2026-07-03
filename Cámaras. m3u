@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1,Cámara 1
+rtsp://admin:Sraldama26@192.168.1.29:554/Streaming/Channels/102
+#EXTINF:-1,Cámara 2
+rtsp://admin:Sraldama26@192.168.1.29:554/Streaming/Channels/202
+#EXTINF:-1,Cámara 3
+rtsp://admin:Sraldama26@192.168.1.29:554/Streaming/Channels/302
+#EXTINF:-1,Cámara 4
+rtsp://admin:Sraldama26@192.168.1.29:554/Streaming/Channels/402
+#EXTINF:-1,Cámara 5
+rtsp://admin:Sraldama26@192.168.1.29:554/Streaming/Channels/502
+#EXTINF:-1,Cámara 6
+rtsp://admin:Sraldama26@192.168.1.29:554/Streaming/Channels/602
+#EXTINF:-1,Cámara 7
+rtsp://admin:Sraldama26@192.168.1.29:554/Streaming/Channels/702
+#EXTINF:-1,Cámara 8
+rtsp://admin:Sraldama26@192.168.1.29:554/Streaming/Channels/802
